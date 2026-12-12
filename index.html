@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>⚡ ANIME QUIZ</h1>
+    <p>Teste tes connaissances sur les animés !</p>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Bienvenue dans Anime Quiz !</h2>
+      <p>Es-tu un vrai fan d'animés ?</p>
+      <button onclick="startQuiz()">Commencer</button>
+    </section>
+
+    <section id="quiz" class="hidden">
+      <h2 id="question">Question</h2>
+      <div id="answers"></div>
+      <p id="progress"></p>
+      <button id="next" onclick="nextQuestion()" disabled>
+        Question suivante
+      </button>
+    </section>
+
+    <section id="result" class="hidden">
+      <h2>Quiz terminé !</h2>
+      <p id="score"></p>
+      <button onclick="restartQuiz()">Rejouer</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
